@@ -1,4 +1,7 @@
 package edu.course.lab05;
 
-public class SampleStatus {
+public enum SampleStatus {
+    RAW,
+    VALIDATED,
+    READY
 }
